@@ -1,0 +1,37 @@
+body {
+  background-color: #f4f7fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+}
+
+.app-shell {
+  max-width: 1320px;
+}
+
+.header-banner {
+  background: linear-gradient(135deg, #1b365d, #2c5282);
+  color: #ffffff;
+  padding: 22px 26px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(27, 54, 93, 0.16);
+}
+
+.text-primary-dark {
+  color: #1b365d;
+}
+
+.nav-tabs .nav-link {
+  color: #475569;
+  border-radius: 6px 6px 0 0;
+}
+
+.nav-tabs .nav-link.active {
+  color: #1b365d;
+  font-weight: 600;
+  border-color: #dee2e6 #dee2e6 #ffffff;
+}
+
+.math-table td,
+.math-table th {
+  white-space: nowrap;
+}
