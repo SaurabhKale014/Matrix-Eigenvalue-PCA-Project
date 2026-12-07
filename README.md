@@ -139,10 +139,3 @@ install.packages(c("shiny", "ggplot2"))
 
 ---
 
-## Running the Original Shiny Backup (Optional)
-
-To run the original Shiny version:
-```r
-setwd("f:/MMIT/Matrix_Eigenvalue_PCA_Project")
-shiny::runApp()
-```
